@@ -1,0 +1,23 @@
+[
+    {
+        "certificate_id": "CERT-001",
+        "recipient_name": "Иван Петров",
+        "topic": "Python-разработка",
+        "description": "Успешно завершил курс по программированию на Python с отличием",
+        "date": "2026-06-16"
+    },
+    {
+        "certificate_id": "CERT-002",
+        "recipient_name": "Мария Смирнова",
+        "topic": "Data Science",
+        "description": "Продемонстрировала выдающиеся результаты в области анализа данных",
+        "date": "2026-06-17"
+    },
+    {
+        "certificate_id": "CERT-003",
+        "recipient_name": "Алексей Иванов",
+        "topic": "Веб-разработка",
+        "description": "Создал полноценное веб-приложение на Django",
+        "date": "2026-06-18"
+    }
+]

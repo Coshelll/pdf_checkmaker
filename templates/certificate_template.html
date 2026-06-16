@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сертификат</title>
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 1.5cm;
+        }
+        body {
+            font-family: 'DejaVu Sans', 'Arial', sans-serif;
+            text-align: center;
+            background: #fefefe;
+        }
+        .certificate {
+            border: 8px double #2c3e50;
+            padding: 40px;
+            background: #ffffff;
+            height: 100%;
+        }
+        .certificate h1 {
+            font-size: 48px;
+            color: #2c3e50;
+            letter-spacing: 8px;
+            margin-top: 20px;
+        }
+        .certificate .subtitle {
+            font-size: 20px;
+            color: #7f8c8d;
+            margin: 10px 0 30px;
+        }
+        .certificate .recipient {
+            font-size: 36px;
+            font-weight: bold;
+            color: #2980b9;
+            margin: 30px 0;
+            padding: 20px;
+            border-top: 2px dashed #bdc3c7;
+            border-bottom: 2px dashed #bdc3c7;
+        }
+        .certificate .description {
+            font-size: 18px;
+            color: #34495e;
+            margin: 20px 0;
+            line-height: 1.8;
+        }
+        .certificate .date {
+            font-size: 16px;
+            color: #7f8c8d;
+            margin-top: 40px;
+        }
+        .certificate .signature {
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 50px;
+        }
+        .certificate .signature div {
+            text-align: center;
+        }
+        .certificate .signature .line {
+            width: 200px;
+            border-top: 1px solid #333;
+            margin: 5px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="certificate">
+        <h1>СЕРТИФИКАТ</h1>
+        <div class="subtitle">Настоящим подтверждается, что</div>
+        
+        <div class="recipient">
+            {{ recipient_name }}
+        </div>
+        
+        <div class="description">
+            {{ description }}
+            <br>
+            <strong>Тема:</strong> {{ topic }}
+        </div>
+        
+        <div class="date">
+            Выдан: {{ date }}
+        </div>
+        
+        <div class="signature">
+            <div>
+                <div class="line"></div>
+                <span>Руководитель</span>
+            </div>
+            <div>
+                <div class="line"></div>
+                <span>Дата</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
